@@ -1,5 +1,6 @@
 # grafana-alloy-config
 
+```yaml
 prometheus.exporter.unix "node" {
 }
 
@@ -20,3 +21,4 @@ prometheus.remote_write "mimir" {
     }
   }
 }
+```
